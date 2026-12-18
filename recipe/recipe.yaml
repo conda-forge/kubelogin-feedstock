@@ -1,7 +1,7 @@
 schema_version: 1
 
 context:
-  version: "0.2.22"
+  version: "0.2.23"
 
 package:
   name: kubelogin
@@ -9,7 +9,7 @@ package:
 
 source:
   url: https://github.com/Azure/kubelogin/archive/v${{ version }}.tar.gz
-  sha256: b03f8e545304143b3aa76c8221a633a080dc140d4bd6d801a199359e219a74ef
+  sha256: 4a48627a9eb4c24e3d0d0a6cbb3e6a8c17617280f516cd17cc60b8ee2f268165
   target_directory: src
 
 build:
